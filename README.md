@@ -1,6 +1,6 @@
 # cors-proxy
 
-Sebuah **CORS proxy** sederhana yang dijalankan di [Cloudflare Workers](https://workers.cloudflare.com/). Worker ini menerima request dari browser, meneruskan-nya ke URL tujuan, lalu menambahkan header CORS pada respons sehingga aplikasi frontend bisa memanggil API lintas domain tanpa dibatasi kebijakan *same-origin* browser.
+Sebuah **CORS proxy** sederhana yang dijalankan di [Cloudflare Workers](https://workers.cloudflare.com/). Worker ini menerima request dari browser, meneruskan-nya ke URL tujuan, lalu menambahkan header CORS pada respons sehingga aplikasi frontend bisa memanggil API lintas domain tanpa dibatasi kebijakan _same-origin_ browser.
 
 ## Cara kerja
 
@@ -110,7 +110,7 @@ jobs:
 Langkah tambahan di dashboard GitHub:
 
 1. Buka **Settings → Secrets and variables → Actions** pada repository.
-2. Buat *repository secret* bernama `CLOUDFLARE_API_TOKEN` berisi API token dari akun Cloudflare (dengan permission *Edit Cloudflare Workers*).
+2. Buat _repository secret_ bernama `CLOUDFLARE_API_TOKEN` berisi API token dari akun Cloudflare (dengan permission _Edit Cloudflare Workers_).
 3. Setiap push ke `main` akan menjalankan workflow di atas dan worker langsung di-deploy.
 
 ## Konfigurasi

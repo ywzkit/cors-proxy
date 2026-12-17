@@ -9,7 +9,9 @@ export default {
         headers: {
           "Access-Control-Allow-Origin": origin,
           "Access-Control-Allow-Methods": "GET, POST, PUT, DELETE, OPTIONS",
-          "Access-Control-Allow-Headers": headers.get("Access-Control-Request-Headers") || "Content-Type, Authorization",
+          "Access-Control-Allow-Headers":
+            headers.get("Access-Control-Request-Headers") ||
+            "Content-Type, Authorization",
           "Access-Control-Max-Age": "86400",
         },
       });
@@ -40,7 +42,10 @@ export default {
       const response = await fetch(proxyRequest);
       const responseHeaders = new Headers(response.headers);
       responseHeaders.set("Access-Control-Allow-Origin", origin);
-      responseHeaders.set("Access-Control-Allow-Methods", "GET, POST, PUT, DELETE, OPTIONS");
+      responseHeaders.set(
+        "Access-Control-Allow-Methods",
+        "GET, POST, PUT, DELETE, OPTIONS"
+      );
 
       return new Response(response.body, {
         status: response.status,
