@@ -1,0 +1,12 @@
+# Dependencies
+node_modules/
+
+# Wrangler local cache / state
+.wrangler/
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.*
